@@ -165,6 +165,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Competitive Ads Extractor](./competitive-ads-extractor/) - Extracts and analyzes competitors' ads from ad libraries to understand messaging and creative approaches that resonate.
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
+- [kreatix-skills](https://github.com/abrahimceylan/kreatix-skills) - Three skills for the Kreatix social media scheduler: schedule one video to many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts with a caption per platform, plan a week of posts, and write a report from the numbers. The agent shows its plan and waits for your yes before scheduling. Needs a Kreatix account with a paid plan or a running trial. *By [@abrahimceylan](https://github.com/abrahimceylan)*
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
 
 ### Communication & Writing
